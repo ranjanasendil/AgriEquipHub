@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriEquip Hub</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- LOADER -->
+<div id="loader">
+
+    <div class="spinner"></div>
+
+    <h2>Loading AgriEquip Hub...</h2>
+
+</div>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>🌱 AgriEquip Hub</h1>
+        <p>Empowering Agriculture with Modern Equipment</p>
+    </header>
+
+    <!-- ================= NAVIGATION ================= -->
+<nav>
+    <button class="menu-btn" onclick="toggleMenu()">
+    ☰
+</button>
+
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#equipment">Equipment</a>
+    <a href="#featured">Featured</a>
+    <a href="#impact">Impact</a>
+    <a href="#news">News</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <button id="darkModeBtn" onclick="toggleDarkMode()">
+    🌙 Dark Mode
+</button>
+</nav>
+
+ <!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Empowering Agriculture with Modern Equipment</h1>
+
+        <p>
+            Discover plant production equipment, smart farming technologies,
+            maintenance guides, and agricultural innovations all in one place.
+        </p>
+
+        <a href="equipment.html" class="btn">Explore Equipment</a>
+
+        <a href="about.html" class="btn btn-secondary">Learn More</a>
+
+<!-- Search Box -->
+
+<div class="search-box">
+
+    <input type="text" id="searchInput"
+        placeholder="Search equipment...">
+
+    <button onclick="searchEquipment()">
+        Search
+    </button>
+
+</div>
+ </div>
+</section>
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+
+        <h2>About AgriEquip Hub</h2>
+
+        <p>
+            Agriculture is the backbone of our country, and modern equipment
+            helps farmers increase productivity while reducing labour and time.
+            AgriEquip Hub aims to educate students, farmers, and agricultural
+            professionals about various agricultural implements.
+        </p>
+
+    </section>
+
+    <!-- ================= EQUIPMENT CATEGORIES ================= -->
+    <section id="equipment">
+
+        <h2>Equipment Categories</h2>
+
+        <ul>
+            <li>Primary Tillage Equipment</li>
+            <li>Secondary Tillage Equipment</li>
+            <li>Sowing & Planting Equipment</li>
+            <li>Fertilizer Application Equipment</li>
+            <li>Irrigation Equipment</li>
+            <li>Plant Protection Equipment</li>
+            <li>Harvesting Equipment</li>
+            <li>Post-Harvest Equipment</li>
+        </ul>
+
+    </section>
+
+    <!-- ================= WHY CHOOSE ================= -->
+    <section>
+
+        <h2>Why Choose AgriEquip Hub?</h2>
+
+        <ul>
+            <li>✔ Easy-to-understand explanations</li>
+            <li>✔ Modern agricultural equipment information</li>
+            <li>✔ Maintenance and safety tips</li>
+            <li>✔ Suitable for students and farmers</li>
+            <li>✔ Simple and user-friendly design</li>
+        </ul>
+
+    </section>
+    <!-- ================= FEATURED EQUIPMENT ================= -->
+
+<section class="equipment-section" id="featured">
+
+    <h2>Featured Equipment</h2>
+
+    <div class="equipment-container">
+
+        <!-- Tractor -->
+        <div class="equipment-card">
+            <img src="images/tractor.jpg" alt="Tractor">
+            <h3>Tractor</h3>
+            <p>Powerful agricultural machine used for ploughing, tilling and transporting farm equipment.</p>
+            <a href="equipment-details.html" class="btn">Read More</a>
+        </div>
+
+        <!-- Seed Drill -->
+        <div class="equipment-card">
+            <img src="images/seed-drill.jpg" alt="Seed Drill">
+            <h3>Seed Drill</h3>
+            <p>Places seeds at the correct depth and spacing for better crop growth.</p>
+            <a href="equipment-details.html" class="btn">Read More</a>
+        </div>
+
+        <!-- Power Sprayer -->
+        <div class="equipment-card">
+            <img src="images/sprayer.jpg" alt="Power Sprayer">
+            <h3>Power Sprayer</h3>
+            <p>Used to spray pesticides, herbicides and liquid fertilizers efficiently.</p>
+            <a href="equipment-details.html" class="btn">Read More</a>
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= OUR IMPACT ================= -->
+
+<section class="stats" id="impact">
+
+    <h2>Our Impact</h2>
+
+    <div class="stats-container">
+
+        <div class="stat-box">
+            <h3 class="counter" data-target="500">0</h3>
+            <p>Farm Equipment</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 class="counter" data-target="1000">0</h3>
+            <p>Farmers Benefited</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 class="counter" data-target="50">0</h3>
+            <p>Modern Technologies</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 class="counter" data-target="200">0</h3>
+            <p>Educational Articles</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= LATEST NEWS ================= -->
+
+<section class="news" id="news">
+
+    <h2>Latest Agricultural News</h2>
+
+    <div class="news-container">
+
+        <div class="news-card">
+            <h3>🚜 Smart Farming with AI</h3>
+            <p>
+                Artificial Intelligence is helping farmers improve crop production,
+                reduce waste, and monitor plant health efficiently.
+            </p>
+        </div>
+
+        <div class="news-card">
+            <h3>🌱 Modern Irrigation Systems</h3>
+            <p>
+                Drip irrigation and smart water management systems help save water
+                while increasing crop yield.
+            </p>
+        </div>
+
+        <div class="news-card">
+            <h3>🌾 Sustainable Agriculture</h3>
+            <p>
+                Eco-friendly farming methods improve soil fertility and support
+                long-term agricultural productivity.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+
+        <button class="faq-question">
+            What is AgriEquip Hub?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                AgriEquip Hub is an educational website that provides
+                information about agricultural machinery, modern farming
+                technologies, and equipment maintenance.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="faq-item">
+
+        <button class="faq-question">
+            Who can use this website?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Farmers, agricultural students, researchers, and anyone
+                interested in modern farming equipment.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="faq-item">
+
+        <button class="faq-question">
+            Does this website provide maintenance tips?
+        </button>
+
+        <div class="faq-answer">
+            <p>
+                Yes. The website includes equipment maintenance guidelines,
+                safety precautions, and best farming practices.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>🌱 AgriEquip Hub</h3>
+            <p>
+                Empowering Agriculture with Modern Equipment through
+                education, innovation, and smart farming technologies.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a><br>
+            <a href="about.html">About</a><br>
+            <a href="equipment.html">Equipment</a><br>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+
+            <p>📍 Tamil Nadu, India</p>
+            <p>📧 info@agriequiphub.com</p>
+            <p>📞 +91 98765 43210</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 AgriEquip Hub | All Rights Reserved
+    </p>
+
+</footer>
+<!-- Back To Top Button -->
+
+<button onclick="topFunction()" id="topBtn" title="Go to top">
+
+    ⬆
+
+</button>
+<script src="js/script.js"></script>
+
+</body>
+</html>

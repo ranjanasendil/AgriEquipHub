@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | AgriEquip Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 AgriEquip Hub</h1>
+    <p>Empowering Agriculture with Modern Equipment</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="equipment.html">Equipment</a>
+    <a href="maintenance.html">Maintenance</a>
+    <a href="technology.html">Technology</a>
+    <a href="gallery.html"><b>Gallery</b></a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+    <h2>Plant Production Equipment Gallery</h2>
+
+    <p>
+        Explore some of the most commonly used agricultural machines and equipment used in modern farming.
+    </p>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <img src="images/tractor.jpg" alt="Tractor" onclick="openImage(this.src)">
+            <h3>Tractor</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/disc-plough.jpg" alt="Disc Plough" onclick="openImage(this.src)">
+            <h3>Disc Plough</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/cultivator.jpg" alt="Cultivator" onclick="openImage(this.src)">
+            <h3>Cultivator</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/seed-drill.jpg" alt="Seed Drill" onclick="openImage(this.src)">
+            <h3>Seed Drill</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/sprayer.jpg" alt="Power Sprayer" onclick="openImage(this.src)">
+            <h3>Power Sprayer</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/harvester.jpg" alt="Combine Harvester" onclick="openImage(this.src)">
+            <h3>Combine Harvester</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<div id="lightbox">
+    <span id="closeBtn" onclick="closeImage()">&times;</span>
+    <img id="lightboxImg">
+</div>
+
+<footer class="footer">
+    <p>© 2026 AgriEquip Hub | All Rights Reserved</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
